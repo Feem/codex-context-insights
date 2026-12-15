@@ -1,0 +1,20 @@
+{
+  "name": "context-insights",
+  "version": "1.0.0",
+  "description": "在本机分析 Codex 跨会话用量、缓存、上下文组成、压缩和 Agent 协作。",
+  "author": { "name": "Context Insights" },
+  "keywords": ["context", "tokens", "codex", "上下文洞察"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "上下文洞察",
+    "shortDescription": "浏览 Codex 的用量趋势、请求时间线与 Agent 编队",
+    "longDescription": "在本机读取 Codex 会话日志，按天、工作区、工具或技能筛选。查看每一步的窗口用量、可见文本估算、压缩事件和父子 Agent 活动。支持本地实时面板和离线快照。",
+    "developerName": "Context Insights",
+    "category": "Productivity",
+    "capabilities": ["Local", "Read", "Interactive"],
+    "defaultPrompt": ["打开上下文洞察", "查看当前会话的上下文组成和压缩记录", "分析最近 7 天的 Codex Token 用量"],
+    "brandColor": "#6155D9",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

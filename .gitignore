@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.local.html
+.DS_Store
+/build/
+*.app/
+*.zip
+*.jsonl
+.env
+.env.*

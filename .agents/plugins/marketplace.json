@@ -1,0 +1,12 @@
+{
+  "name": "context-local",
+  "interface": { "displayName": "Context Insights" },
+  "plugins": [
+    {
+      "name": "context-insights",
+      "source": { "source": "local", "path": "./plugins/context-insights" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
